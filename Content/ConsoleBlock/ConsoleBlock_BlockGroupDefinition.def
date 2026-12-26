@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c41f6a27-93bd-4e05-a8d2-6f0b57e30002",
+    "Name": "Console Block",
+    "Order": 50,
+    "Subcategories": [
+      {
+        "Key": "c41f6a27-93bd-4e05-a8d2-6f0b57e38002",
+        "Value": "dd74ab72-433e-4952-8188-d3d83c3d5ade"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

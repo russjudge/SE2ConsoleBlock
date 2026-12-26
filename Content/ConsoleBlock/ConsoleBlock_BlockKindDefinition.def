@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c41f6a27-93bd-4e05-a8d2-6f0b57e30001",
+    "Name": "Console Block",
+    "Description": "A tactical table. Its top is one large display and there is a screen on two opposite sides. Choose one of your blueprints on the Control page and it stands above the table as a hologram, which you can move, turn and make smaller. The hologram is for show only: it can't be welded. Attaches at the bottom. Needs power.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "c41f6a27-93bd-4e05-a8d2-6f0b57e38001",
+        "Value": "c41f6a27-93bd-4e05-a8d2-6f0b57e30002"
+      }
+    ]
+  }
+}

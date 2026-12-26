@@ -1,0 +1,67 @@
+{
+  "$Bundles": {
+    "Game2": "4.0.0.2306",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.0.0.2306"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.Lcd.LcdMultiPanelDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "c41f6a27-93bd-4e05-a8d2-6f0b57e32009",
+    "Surfaces": {
+      "$DeltaEncoded": true,
+      "Keys": [
+        "c41f6a27-93bd-4e05-a8d2-6f0b57e3a050",
+        "c41f6a27-93bd-4e05-a8d2-6f0b57e3a051",
+        "c41f6a27-93bd-4e05-a8d2-6f0b57e3a052"
+      ],
+      "Changed": [
+        {
+          "Kind": "Insert",
+          "Index": 0,
+          "Value": {
+            "MeshPartName": "ConsoleTop",
+            "Resolution": {
+              "X": 1024,
+              "Y": 744
+            },
+            "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+            "AspectRatio": 1.3763,
+            "UseOnlineTexture": true,
+            "DefaultDisplayName": "Table top"
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 1,
+          "Value": {
+            "MeshPartName": "ConsoleSideA",
+            "Resolution": {
+              "X": 1024,
+              "Y": 312
+            },
+            "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+            "AspectRatio": 3.2821,
+            "UseOnlineTexture": true,
+            "DefaultDisplayName": "Front screen"
+          }
+        },
+        {
+          "Kind": "Insert",
+          "Index": 2,
+          "Value": {
+            "MeshPartName": "ConsoleSideB",
+            "Resolution": {
+              "X": 1024,
+              "Y": 312
+            },
+            "DefaultScreenMaterial": "8a35c12c-0fb9-45fa-be7b-6d97cb624c75",
+            "AspectRatio": 3.2821,
+            "UseOnlineTexture": true,
+            "DefaultDisplayName": "Rear screen"
+          }
+        }
+      ],
+      "Removed": []
+    }
+  }
+}
